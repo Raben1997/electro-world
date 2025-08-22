@@ -132,7 +132,7 @@ const Header = () => {
 
                         {session ? (
                             <button
-                                className="btn bg-[#2563EB] hover:bg-[#1E40AF] text-white border-none"
+                                className="btn rounded-lg bg-[#2563EB] hover:bg-[#1E40AF] text-white border-none"
                                 onClick={() => {
                                     const protectedRoutes = ["/dashboard/add-product", "/dashboard"]; // protected pages
                                     if (protectedRoutes.includes(pathname)) {
@@ -146,7 +146,7 @@ const Header = () => {
                             </button>
                         ) : (
                             <button
-                                className="btn bg-[#2563EB] hover:bg-[#1E40AF] text-white border-none"
+                                className="btn bg-[#2563EB] hover:bg-[#1E40AF] text-white border-none rounded-lg"
                                 onClick={() => router.push("/login")}
                             >
                                 Login
