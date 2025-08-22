@@ -4,6 +4,11 @@
 
 This project demonstrates a full-stack application with server-side APIs, authentication, and dynamic rendering.
 
+---
+
+## Live Demo
+
+🌐 [Electro-World Live](https://electroworld-ivory.vercel.app/)
 
 ---
 
@@ -23,11 +28,9 @@ This project demonstrates a full-stack application with server-side APIs, authen
 
 - **Frontend:** Next.js (App Router), React, Tailwind CSS  
 - **Backend / API:** Next.js API Routes
-- **Database:** MongoDB (Atlas or local)  
+- **Database:** MongoDB  
 - **Authentication:** NextAuth.js (Google OAuth)  
 - **Alerts / Notifications:** SweetAlert2  
 
----
 
-## Project Structure
 
